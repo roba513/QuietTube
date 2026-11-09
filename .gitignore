@@ -1,0 +1,13 @@
+build/
+artifacts/
+.bkit/
+.grok/
+xcuserdata/
+DerivedData/
+.DS_Store
+*.xcarchive
+*.ipa
+*.p8
+*.log
+ExportOptions*.plist
+Probe.swift

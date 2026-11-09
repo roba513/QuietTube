@@ -1,0 +1,15 @@
+#quiettube-banner {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 16px;
+  z-index: 2147483646;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(18, 53, 45, 0.94) !important;
+  color: #f6f3ec !important;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, sans-serif !important;
+  text-align: center;
+  pointer-events: none;
+}

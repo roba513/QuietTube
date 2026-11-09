@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuietTube</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="mast">
+    <span class="mark" aria-hidden="true"></span>
+    <div>
+      <h1>QuietTube</h1>
+      <p>Safari의 YouTube 웹 전용</p>
+    </div>
+  </header>
+  <form id="settings-form">
+    <fieldset>
+      <legend>숨기기</legend>
+      <label class="check" for="hide-shorts-search"><input id="hide-shorts-search" type="checkbox"> 검색 결과의 숏츠</label>
+      <label class="check" for="hide-shorts-channel"><input id="hide-shorts-channel" type="checkbox"> 채널 페이지의 숏츠</label>
+      <label class="check" for="hide-shorts-home"><input id="hide-shorts-home" type="checkbox"> 홈 피드의 숏츠</label>
+      <label class="check" for="hide-shorts-subscriptions"><input id="hide-shorts-subscriptions" type="checkbox"> 구독 피드의 숏츠</label>
+      <label class="check" for="hide-shorts-navigation"><input id="hide-shorts-navigation" type="checkbox"> 하단 숏츠 탭</label>
+      <p class="hint">다섯 곳은 따로 저장됩니다. 기본값은 채널 페이지와 홈 피드만 숨기고, 검색 결과, 구독 피드, 하단 숏츠 탭은 남겨 둡니다.</p>
+      <label class="check" for="hide-home"><input id="hide-home" type="checkbox"> 홈 추천</label>
+      <p class="hint">홈 피드에만 적용됩니다. 검색 결과와 구독 페이지는 숨기지 않습니다.</p>
+      <label class="check" for="hide-related"><input id="hide-related" type="checkbox"> 시청 페이지의 관련 동영상</label>
+      <label class="check" for="hide-comments"><input id="hide-comments" type="checkbox"> 댓글</label>
+    </fieldset>
+    <fieldset>
+      <legend>썸네일</legend>
+      <label for="thumbnail-mode">표시</label>
+      <select id="thumbnail-mode">
+        <option value="normal">보통</option>
+        <option value="grayscale">흑백</option>
+        <option value="blur">흐림</option>
+      </select>
+    </fieldset>
+    <fieldset>
+      <legend>차단</legend>
+      <label for="blocked-keywords">키워드</label>
+      <textarea id="blocked-keywords" rows="4" maxlength="9000" placeholder="한 줄에 하나. 제목에 포함되면 가립니다."></textarea>
+      <label for="blocked-channels">채널</label>
+      <textarea id="blocked-channels" rows="4" maxlength="9000" placeholder="한 줄에 하나. 표시 이름과 정확히 비교합니다."></textarea>
+      <p class="hint">채널은 앞의 @, 대소문자, 연속 공백을 무시합니다. 키워드와 채널 차단은 검색 결과와 구독에도 적용됩니다. 한 항목은 80자, 목록은 100개까지입니다.</p>
+    </fieldset>
+    <ul id="errors" hidden></ul>
+    <button id="save" type="submit">저장</button>
+    <p id="status" role="status"></p>
+    <p class="hint">이 팝업이 설정의 기준입니다. QuietTube 앱과 동기화되지 않으며, 값은 이 Safari의 browser.storage.local에만 저장됩니다.</p>
+  </form>
+  <script src="browser-api.js"></script>
+  <script src="settings.js"></script>
+  <script src="storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

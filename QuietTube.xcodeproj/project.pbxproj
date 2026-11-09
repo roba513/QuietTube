@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00AD91B3C2C438455F20EC53 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = B5EF9012491E23A6BF24C131 /* popup.html */; };
+		0A153DC7301208B454B5A9F2 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 366515289EFCBC38216D7A11 /* manifest.json */; };
+		19084A7BCB41ACE7834155D5 /* QuietTubeExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1689B953745E0260BB8DE991 /* QuietTubeExtension.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		2D55BC829EB3B74B3A8557CA /* icon-48.png in Resources */ = {isa = PBXBuildFile; fileRef = 93A3F4AA2D749506233FE251 /* icon-48.png */; };
+		30B5B7C2DF53E9734A78F5F5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 833FA19E3E1C0CEE55AD8BE9 /* Assets.xcassets */; };
+		416190597792A05EEC9F7124 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3B4083C713AFD541376021BE /* PrivacyInfo.xcprivacy */; };
+		4DCFA42D742AD103540DF367 /* browser-api.js in Resources */ = {isa = PBXBuildFile; fileRef = 49B03A63ABCA39805A303AA1 /* browser-api.js */; };
+		52139E3A3B327A7AA47B9108 /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = E418D6E42373C5C1537EA14C /* content.js */; };
+		6A595C79A4ADD7D17CDB5598 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 22515996F585C5DE4233CDB1 /* popup.js */; };
+		72ADD7D5A080A32E5EE3BD4F /* storage.js in Resources */ = {isa = PBXBuildFile; fileRef = 67F3C86917B930D811336297 /* storage.js */; };
+		72AFD80AB10273E085EDD912 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 28B415266737AC1091EB7F54 /* popup.css */; };
+		9E6B1940FD6B8882BC066E51 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F4D26D7C97E73A059FCD55 /* SafariWebExtensionHandler.swift */; };
+		A56F1CA827D30D0EA34F472B /* settings.js in Resources */ = {isa = PBXBuildFile; fileRef = 0528A8A1949D628BDE5DE61B /* settings.js */; };
+		A6001E7AE7FD7E2D93CB4C25 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8D53EFA690B474D7EA2B784 /* SetupView.swift */; };
+		AFFB0C0773AF11B68896AA45 /* QuietTubeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26CB11EBEA4A5332066B7109 /* QuietTubeApp.swift */; };
+		BDA477344B620C711CFDBDB6 /* icon-128.png in Resources */ = {isa = PBXBuildFile; fileRef = 7197216B50FC53E46E78577D /* icon-128.png */; };
+		C9FD7F88E4D59B9C6A4F34F1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 78A8F945E810C793274402A9 /* PrivacyInfo.xcprivacy */; };
+		CCE7F1BB6D077E3355670DAF /* filters.js in Resources */ = {isa = PBXBuildFile; fileRef = 25199FD124D5D97CF33EB0ED /* filters.js */; };
+		DC72AB0CD87DAED2A489F449 /* content.css in Resources */ = {isa = PBXBuildFile; fileRef = CC314A141A7DD0E372A767F7 /* content.css */; };
+		E3CD22BC8537B8ECD8E8BDF5 /* icon-96.png in Resources */ = {isa = PBXBuildFile; fileRef = 1D7E53FA9D104BFE9C6697DE /* icon-96.png */; };
+		F55CB381F6B3ADECA468B883 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 193A82F5D4FFA6105D0D5DBA /* background.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ABDA55E990FFD552A3C683DF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA2BBF3E555965AAF3701A0E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4F172C82F22B866A7240A77;
+			remoteInfo = QuietTubeExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1B03167C0C94A0EC65CA1A1A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				19084A7BCB41ACE7834155D5 /* QuietTubeExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0528A8A1949D628BDE5DE61B /* settings.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = settings.js; sourceTree = "<group>"; };
+		1689B953745E0260BB8DE991 /* QuietTubeExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = QuietTubeExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		193A82F5D4FFA6105D0D5DBA /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = background.js; sourceTree = "<group>"; };
+		1D7E53FA9D104BFE9C6697DE /* icon-96.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-96.png"; sourceTree = "<group>"; };
+		22515996F585C5DE4233CDB1 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
+		25199FD124D5D97CF33EB0ED /* filters.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = filters.js; sourceTree = "<group>"; };
+		26CB11EBEA4A5332066B7109 /* QuietTubeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuietTubeApp.swift; sourceTree = "<group>"; };
+		28B415266737AC1091EB7F54 /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = popup.css; sourceTree = "<group>"; };
+		366515289EFCBC38216D7A11 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		3B4083C713AFD541376021BE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		49B03A63ABCA39805A303AA1 /* browser-api.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "browser-api.js"; sourceTree = "<group>"; };
+		53F4D26D7C97E73A059FCD55 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		67F3C86917B930D811336297 /* storage.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = storage.js; sourceTree = "<group>"; };
+		7197216B50FC53E46E78577D /* icon-128.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-128.png"; sourceTree = "<group>"; };
+		78A8F945E810C793274402A9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		833FA19E3E1C0CEE55AD8BE9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		93A3F4AA2D749506233FE251 /* icon-48.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-48.png"; sourceTree = "<group>"; };
+		B5EF9012491E23A6BF24C131 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = popup.html; sourceTree = "<group>"; };
+		C4FF9019FE7D53B29B7E0461 /* QuietTube.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = QuietTube.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC314A141A7DD0E372A767F7 /* content.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = content.css; sourceTree = "<group>"; };
+		E418D6E42373C5C1537EA14C /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = content.js; sourceTree = "<group>"; };
+		E8D53EFA690B474D7EA2B784 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		20D6F3D5CC136C963FAAA974 /* QuietTubeExtension */ = {
+			isa = PBXGroup;
+			children = (
+				DBA621D0E21889E3DED67F23 /* Resources */,
+				3B4083C713AFD541376021BE /* PrivacyInfo.xcprivacy */,
+				53F4D26D7C97E73A059FCD55 /* SafariWebExtensionHandler.swift */,
+			);
+			path = QuietTubeExtension;
+			sourceTree = "<group>";
+		};
+		2BA9341034C2F333E5A1ABEE = {
+			isa = PBXGroup;
+			children = (
+				F3F8B8E49B42E96E3832FC79 /* QuietTube */,
+				20D6F3D5CC136C963FAAA974 /* QuietTubeExtension */,
+				F630905D8A5D9B3EB2A1E403 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DBA621D0E21889E3DED67F23 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				193A82F5D4FFA6105D0D5DBA /* background.js */,
+				49B03A63ABCA39805A303AA1 /* browser-api.js */,
+				CC314A141A7DD0E372A767F7 /* content.css */,
+				E418D6E42373C5C1537EA14C /* content.js */,
+				25199FD124D5D97CF33EB0ED /* filters.js */,
+				93A3F4AA2D749506233FE251 /* icon-48.png */,
+				1D7E53FA9D104BFE9C6697DE /* icon-96.png */,
+				7197216B50FC53E46E78577D /* icon-128.png */,
+				366515289EFCBC38216D7A11 /* manifest.json */,
+				28B415266737AC1091EB7F54 /* popup.css */,
+				B5EF9012491E23A6BF24C131 /* popup.html */,
+				22515996F585C5DE4233CDB1 /* popup.js */,
+				0528A8A1949D628BDE5DE61B /* settings.js */,
+				67F3C86917B930D811336297 /* storage.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F3F8B8E49B42E96E3832FC79 /* QuietTube */ = {
+			isa = PBXGroup;
+			children = (
+				833FA19E3E1C0CEE55AD8BE9 /* Assets.xcassets */,
+				78A8F945E810C793274402A9 /* PrivacyInfo.xcprivacy */,
+				26CB11EBEA4A5332066B7109 /* QuietTubeApp.swift */,
+				E8D53EFA690B474D7EA2B784 /* SetupView.swift */,
+			);
+			path = QuietTube;
+			sourceTree = "<group>";
+		};
+		F630905D8A5D9B3EB2A1E403 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C4FF9019FE7D53B29B7E0461 /* QuietTube.app */,
+				1689B953745E0260BB8DE991 /* QuietTubeExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A30D5AD0A825658BFC592CF3 /* QuietTube */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 41CEAF86E0F782096904ED40 /* Build configuration list for PBXNativeTarget "QuietTube" */;
+			buildPhases = (
+				3152A5872BDC934DABA0E249 /* Sources */,
+				67F75E05042B704D8B8BBCEE /* Resources */,
+				1B03167C0C94A0EC65CA1A1A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				882FFBFA1A7B7C37BA99E44E /* PBXTargetDependency */,
+			);
+			name = QuietTube;
+			packageProductDependencies = (
+			);
+			productName = QuietTube;
+			productReference = C4FF9019FE7D53B29B7E0461 /* QuietTube.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C4F172C82F22B866A7240A77 /* QuietTubeExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07DEAAE2C70F976336764625 /* Build configuration list for PBXNativeTarget "QuietTubeExtension" */;
+			buildPhases = (
+				8E378C2FDC5229EF5EC589B6 /* Sources */,
+				619920D7FA8F66995730E9F6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuietTubeExtension;
+			packageProductDependencies = (
+			);
+			productName = QuietTubeExtension;
+			productReference = 1689B953745E0260BB8DE991 /* QuietTubeExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA2BBF3E555965AAF3701A0E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A30D5AD0A825658BFC592CF3 = {
+						ProvisioningStyle = Automatic;
+					};
+					C4F172C82F22B866A7240A77 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 87A8ABA8512986426993B25E /* Build configuration list for PBXProject "QuietTube" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2BA9341034C2F333E5A1ABEE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F630905D8A5D9B3EB2A1E403 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A30D5AD0A825658BFC592CF3 /* QuietTube */,
+				C4F172C82F22B866A7240A77 /* QuietTubeExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		619920D7FA8F66995730E9F6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				416190597792A05EEC9F7124 /* PrivacyInfo.xcprivacy in Resources */,
+				F55CB381F6B3ADECA468B883 /* background.js in Resources */,
+				4DCFA42D742AD103540DF367 /* browser-api.js in Resources */,
+				DC72AB0CD87DAED2A489F449 /* content.css in Resources */,
+				52139E3A3B327A7AA47B9108 /* content.js in Resources */,
+				CCE7F1BB6D077E3355670DAF /* filters.js in Resources */,
+				BDA477344B620C711CFDBDB6 /* icon-128.png in Resources */,
+				2D55BC829EB3B74B3A8557CA /* icon-48.png in Resources */,
+				E3CD22BC8537B8ECD8E8BDF5 /* icon-96.png in Resources */,
+				0A153DC7301208B454B5A9F2 /* manifest.json in Resources */,
+				72AFD80AB10273E085EDD912 /* popup.css in Resources */,
+				00AD91B3C2C438455F20EC53 /* popup.html in Resources */,
+				6A595C79A4ADD7D17CDB5598 /* popup.js in Resources */,
+				A56F1CA827D30D0EA34F472B /* settings.js in Resources */,
+				72ADD7D5A080A32E5EE3BD4F /* storage.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		67F75E05042B704D8B8BBCEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30B5B7C2DF53E9734A78F5F5 /* Assets.xcassets in Resources */,
+				C9FD7F88E4D59B9C6A4F34F1 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3152A5872BDC934DABA0E249 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFFB0C0773AF11B68896AA45 /* QuietTubeApp.swift in Sources */,
+				A6001E7AE7FD7E2D93CB4C25 /* SetupView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E378C2FDC5229EF5EC589B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E6B1940FD6B8882BC066E51 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		882FFBFA1A7B7C37BA99E44E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4F172C82F22B866A7240A77 /* QuietTubeExtension */;
+			targetProxy = ABDA55E990FFD552A3C683DF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2E2F1B1746CACBCC93F2C0FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5DEC1DD6250ECF958D722490 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6BDCE1324BC76BE6F382F65C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = QuietTube/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.quiettube.ios;
+				PRODUCT_NAME = QuietTube;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		87EBA514CD5BB6344B8BDA81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = QuietTubeExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.quiettube.ios.extension;
+				PRODUCT_NAME = QuietTubeExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8DC419E9369D0E5F47E22697 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = QuietTubeExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.quiettube.ios.extension;
+				PRODUCT_NAME = QuietTubeExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C3C49B0CBEBBB60BE2DB299F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = QuietTube/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.quiettube.ios;
+				PRODUCT_NAME = QuietTube;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		07DEAAE2C70F976336764625 /* Build configuration list for PBXNativeTarget "QuietTubeExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				87EBA514CD5BB6344B8BDA81 /* Debug */,
+				8DC419E9369D0E5F47E22697 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		41CEAF86E0F782096904ED40 /* Build configuration list for PBXNativeTarget "QuietTube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BDCE1324BC76BE6F382F65C /* Debug */,
+				C3C49B0CBEBBB60BE2DB299F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		87A8ABA8512986426993B25E /* Build configuration list for PBXProject "QuietTube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E2F1B1746CACBCC93F2C0FF /* Debug */,
+				5DEC1DD6250ECF958D722490 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FA2BBF3E555965AAF3701A0E /* Project object */;
+}
